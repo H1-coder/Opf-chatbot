@@ -1,0 +1,47 @@
+.agent-panel {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.status {
+  margin-bottom: 10px;
+}
+
+.messages {
+  border: 1px solid #ccc;
+  height: 300px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.msg {
+  margin: 5px 0;
+}
+
+.msg.user {
+  color: green;
+}
+
+.msg.agent {
+  color: blue;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+button {
+  padding: 5px 15px;
+  font-size: 14px;
+  cursor: pointer;
+}
